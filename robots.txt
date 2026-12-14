@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zihjyunderek.github.io/Astro-template-demo/sitemap-index.xml
